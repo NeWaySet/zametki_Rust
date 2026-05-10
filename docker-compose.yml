@@ -1,0 +1,15 @@
+services:
+  telegram-bot:
+    build:
+      context: .
+    container_name: zametki-rust-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: sqlite:////app/data/bot.db
+    volumes:
+      - bot-data:/app/data
+
+volumes:
+  bot-data:

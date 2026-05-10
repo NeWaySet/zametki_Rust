@@ -1,0 +1,11 @@
+.git
+.env
+.venv
+__pycache__
+*.pyc
+bot.db
+.ruff_cache
+data
+target
+bot
+pyproject.toml
